@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blureshot/natalchat-mcp",
+  "title": "NatalChat Ephemeris",
+  "description": "Swiss Ephemeris natal positions, current transits, Moon phase and zodiac sign compatibility.",
+  "version": "1.0.0",
+  "websiteUrl": "https://natalchat.com/en/mcp/",
+  "icons": [
+    {
+      "src": "https://natalchat.com/static/images/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://natalchat.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/natalchat-mcp",
+    "source": "github"
+  }
+}

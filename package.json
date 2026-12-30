@@ -1,0 +1,24 @@
+{
+  "name": "natalchat-mcp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Stdio bridge to NatalChat Ephemeris",
+  "repository": "github:blureshot/natalchat-mcp",
+  "mcpName": "io.github.blureshot/natalchat-mcp",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "natalchat-mcp": "bin/natalchat-mcp.js"
+  },
+  "scripts": {
+    "test": "node test/check-remote.mjs",
+    "typecheck": "tsc --strict --skipLibCheck --noEmit --allowJs --checkJs --target es2022 --module nodenext bin/*.js test/*.mjs test/*.js"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/node": "^20",
+    "typescript": "~5.9.3"
+  }
+}
